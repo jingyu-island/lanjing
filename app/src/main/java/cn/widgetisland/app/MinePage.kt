@@ -54,7 +54,7 @@ import java.util.Locale
 // 由 MainActivity.kt 拆分（阶段四）：页面构建逻辑，行为不变。
 
 /** 项目 GitHub 仓库地址；公开后填这里，「关于」里的 GitHub/反馈自动直达。 */
-internal const val PROJECT_GITHUB_URL = "https://github.com/byd9178/lanjingxiaodao"
+internal const val PROJECT_GITHUB_URL = "https://github.com/jingyu-island/lanjing"
 
 
 /** 分组单卡：整组只一层框，组内用平铺行+分隔线，不套娃。 */

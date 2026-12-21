@@ -5,6 +5,8 @@ Package name: `cn.widgetisland.app`, version 1.0.
 
 Download: https://lanjingxiaodao.mysxl.cn/
 
+Source: https://github.com/jingyu-island/lanjing
+
 [中文说明](README.md)
 
 ![Overview of the 26 widgets (sample data)](docs/component-overview.png)

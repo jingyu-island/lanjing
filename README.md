@@ -5,6 +5,8 @@
 
 下载：https://lanjingxiaodao.mysxl.cn/
 
+源码：https://github.com/jingyu-island/lanjing
+
 [English](README.en.md)
 
 ![蓝鲸小岛 26 个组件总览（展示版，示例数据）](docs/component-overview.png)
