@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_pomo">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/pomo_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="番茄钟 · 专注" android:textSize="13sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/pomo_min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25" android:textSize="46sp" android:textStyle="bold" android:textColor="#FFFFFF" android:maxLines="1" />
+        <ImageView android:id="@+id/pomo_min_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="58dp" android:scaleType="fitStart" android:visibility="gone" />
+        <FrameLayout android:id="@+id/pomo_sec_wrap" android:layout_width="64dp" android:layout_height="wrap_content">
+            <Chronometer android:id="@+id/pomo_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|center_vertical" android:text=":00" android:textSize="46sp" android:textStyle="bold" android:textColor="#FFFFFF" android:maxLines="1" android:gravity="end" />
+        </FrameLayout>
+        <ImageView android:id="@+id/pomo_time_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="58dp" android:scaleType="fitStart" android:visibility="gone" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp">
+        <TextView android:id="@+id/pomo_toggle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingLeft="18dp" android:paddingRight="18dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:background="@drawable/btn_circle" android:text="▶ 开始" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/pomo_reset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:paddingLeft="18dp" android:paddingRight="18dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:background="@drawable/btn_circle" android:text="↺ 重置" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    </LinearLayout>
+</FrameLayout>

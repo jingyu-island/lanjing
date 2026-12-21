@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">蓝鲸小岛</string>
+    <string name="widget_desc">蓝鲸小岛桌面小组件，可自由拉伸</string>
+    <string name="w_clock">蓝鲸小岛·时钟</string>
+    <string name="w_calendar">蓝鲸小岛·月历</string>
+    <string name="w_battery">蓝鲸小岛·电量</string>
+    <string name="w_weather">蓝鲸小岛·天气</string>
+    <string name="w_music">蓝鲸小岛·音乐</string>
+    <string name="w_todo">蓝鲸小岛·待办</string>
+    <string name="w_pomodoro">蓝鲸小岛·番茄钟</string>
+    <string name="w_countdown">蓝鲸小岛·倒数日</string>
+    <string name="w_photo">蓝鲸小岛·照片相框</string>
+    <string name="w_counter">蓝鲸小岛·计数器</string>
+    <string name="w_steps">蓝鲸小岛·步数</string>
+    <string name="w_note">蓝鲸小岛·便签</string>
+    <string name="w_habit">蓝鲸小岛·习惯打卡</string>
+    <string name="w_quote">蓝鲸小岛·每日一句</string>
+    <string name="w_analog">蓝鲸小岛·表盘时钟</string>
+    <string name="w_water">蓝鲸小岛·喝水提醒</string>
+    <string name="w_work">蓝鲸小岛·下班倒计时</string>
+    <string name="w_decision">蓝鲸小岛·决策转盘</string>
+    <string name="w_lottery">蓝鲸小岛·今日运势</string>
+    <string name="w_love">蓝鲸小岛·恋爱纪念日</string>
+    <string name="w_earphone">蓝鲸小岛·耳机岛</string>
+    <string name="w_pet">蓝鲸小岛·鲸鱼宠物</string>
+    <string name="w_pet_desc">小蓝鲸陪你喝水、走路、专注，点它摸一摸</string>
+    <string name="w_badge">蓝鲸小岛·工牌</string>
+    <string name="w_salary">蓝鲸小岛·发薪倒数</string>
+    <string name="w_ocean">蓝鲸小岛·海洋</string>
+    <string name="w_sticker">蓝鲸小岛·贴纸</string>
+</resources>

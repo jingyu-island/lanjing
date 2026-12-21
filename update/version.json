@@ -1,0 +1,7 @@
+{
+  "versionCode": 18,
+  "versionName": "1.0",
+  "apkUrl": "https://cnb.cool/lanjing-2026/lanjing-releases/-/releases/download/stable/lanjing-1.0.apk",
+  "sha256": "c9d9396443149a9257d42f863a5bb7a8cb4a3a8a8a0fb24f000ce411ec0e14de",
+  "notes": "蓝鲸小岛 1.0：26 个桌面组件，完全手动添加；鲸鱼宠物、决策转盘、海洋 6 场景、每日一句原创文案；全 App 液态玻璃、皮肤预设与调色盘、圆角四档封顶；预览示例数据、桌面预览可保存为图片；安全与稳定性修复。覆盖安装数据和桌面组件都在，已删除的快捷面板/堆叠/吧唧/签名会被启动器移除。"
+}

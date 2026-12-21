@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_quote">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/quote_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="每日一句" android:textSize="13sp" android:textColor="#CCFFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/quote_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="把日子过成想要的样子" android:textSize="20sp" android:textColor="#FFFFFF" android:textStyle="bold" android:lineSpacingMultiplier="1.3" android:maxLines="3" android:ellipsize="end" />
+    <ImageView android:id="@+id/quote_text_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="34dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/quote_from" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="— 蓝鲸小岛 · 点我换一句" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+    </LinearLayout>
+</FrameLayout>

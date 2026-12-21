@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 吉祥物细节层（浅腹褶皱/侧鳍/喷水/腮红/眼），与mascot_silhouette叠加，剪影tint决定身体色。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="185dp"
+    android:viewportWidth="240" android:viewportHeight="185">
+    <path android:fillColor="#DBEAFE" android:pathData="M94,129 C122,142 174,141 204,120 C201,138 185,149 157,151 C128,153 101,145 94,129 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#3B82F6" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M108,139 Q118,143 129,143" />
+    <path android:fillColor="#00000000" android:strokeColor="#3B82F6" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M141,144 Q152,143 162,140" />
+    <path android:fillColor="#00000000" android:strokeColor="#3B82F6" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M173,137 Q181,133 188,128" />
+    <path android:fillColor="#93C5FD" android:pathData="M154,104 C142,106 130,116 126,130 C138,131 150,122 154,110 C155,106 155,103 154,104 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#93C5FD" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M178,44 C172,33 163,28 155,30" />
+    <path android:fillColor="#00000000" android:strokeColor="#93C5FD" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M189,44 C195,33 204,28 212,30" />
+    <path android:fillColor="#93C5FD" android:pathData="M148.5,31 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 Z" />
+    <path android:fillColor="#93C5FD" android:pathData="M211.5,31 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 Z" />
+    <path android:fillColor="#93C5FD" android:pathData="M180,20 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#93C5FD" android:fillAlpha="0.65" android:pathData="M199,109 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0 Z" />
+    <path android:fillColor="#1E3A5F" android:pathData="M191,94 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

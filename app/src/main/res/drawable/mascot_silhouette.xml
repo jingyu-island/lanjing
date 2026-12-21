@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 极简剪影版：身体+连体尾鳍+喷水单色，默认白色。身体色随主题色setTint；通知小图标靠alpha蒙版。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="185dp"
+    android:viewportWidth="240" android:viewportHeight="185">
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M178,44 C172,33 163,28 155,30" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M189,44 C195,33 204,28 212,30" />
+    <path android:fillColor="#FFFFFF" android:pathData="M148.5,31 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M211.5,31 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M180,20 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M62,48 C73,61 89,68 111,65 C137,61 158,52 183,54 C208,56 224,75 225,100 C226,128 209,147 178,154 C142,162 106,155 89,137 C77,124 70,108 70,94 C63,79 60,63 62,48 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M14,60 C22,45 42,38 57,44 C61,45 67,44 71,41 C86,33 107,37 118,49 C110,59 92,62 79,56 C74,54 69,51 66,51 C62,51 57,54 52,57 C39,64 22,67 14,60 Z" />
+</vector>

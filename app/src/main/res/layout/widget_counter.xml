@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_counter">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/cnt_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="计数器" android:textSize="13sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/cnt_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textSize="46sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/cnt_num_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="62dp" android:scaleType="fitStart" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="4dp">
+        <TextView android:id="@+id/cnt_minus" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:background="@drawable/btn_circle" android:text="−" android:textSize="24sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/cnt_plus" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginLeft="12dp" android:gravity="center" android:background="@drawable/btn_accent" android:text="+" android:textSize="24sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/cnt_reset" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginLeft="12dp" android:paddingLeft="16dp" android:paddingRight="16dp" android:gravity="center" android:background="@drawable/btn_circle" android:text="清零" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    </LinearLayout>
+</FrameLayout>

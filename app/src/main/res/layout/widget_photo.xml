@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_photo">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <ImageView android:id="@+id/photo_img" android:adjustViewBounds="true" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/photo_1" android:scaleType="fitXY" />
+    <TextView android:id="@+id/photo_cap" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="8dp"
+        android:paddingLeft="14dp" android:paddingRight="14dp" android:paddingTop="5dp" android:paddingBottom="5dp"
+        android:background="@drawable/pill_dark" android:text="点我换一张" android:textSize="12sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+</FrameLayout>

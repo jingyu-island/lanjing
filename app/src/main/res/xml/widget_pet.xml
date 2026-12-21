@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 鲸鱼宠物只做 2×2：resizeMode none 不可拉伸改规格；
+     widgetFeatures reconfigurable：安卓 12+ 长按可进设置重选指标，
+     低版本从 App 内已添加组件进入。 -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp" android:minHeight="110dp"
+    android:minResizeWidth="110dp" android:minResizeHeight="110dp"
+    android:maxResizeWidth="110dp" android:maxResizeHeight="110dp"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_whale"
+    android:previewLayout="@layout/widget_whale"
+    android:description="@string/w_pet_desc"
+    android:targetCellWidth="2" android:targetCellHeight="2"
+    android:resizeMode="none"
+    android:widgetFeatures="reconfigurable"
+    android:configure="cn.widgetisland.app.MainActivity"
+    android:widgetCategory="home_screen" />

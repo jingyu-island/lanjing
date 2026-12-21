@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 鲸鱼宠物 2×2：背景透明不套风格底板；投影/身体/喷水三层叠加且
+     水平居中。底部状态文案与 +1 杯同放一条居中的深色半透明胶囊，
+     白字垂直居中，任意壁纸上可读；+1 杯本体高 30dp，外层透明
+     容器保持 40dp 点击区。无按钮时胶囊只包文字、仍然居中。 -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingLeft="2dp" android:paddingRight="2dp"
+        android:paddingTop="2dp" android:paddingBottom="4dp">
+        <FrameLayout
+            android:id="@+id/whale_stage"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+            <ImageView
+                android:id="@+id/whale_shadow"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/whale_shadow" />
+            <ImageView
+                android:id="@+id/whale_body"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/whale_happy" />
+            <ImageView
+                android:id="@+id/whale_spout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/spout_3" />
+        </FrameLayout>
+        <LinearLayout
+            android:id="@+id/whale_capsule"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingLeft="3dp" android:paddingRight="3dp"
+            android:background="@drawable/bg_whale_capsule">
+            <TextView
+                android:id="@+id/whale_text"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:gravity="center"
+                android:paddingLeft="7dp" android:paddingRight="2dp"
+                android:maxWidth="90dp"
+                android:text="鲸鱼宠物"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:autoSizeTextType="uniform"
+                android:autoSizeMinTextSize="8sp"
+                android:autoSizeMaxTextSize="12sp"
+                android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:id="@+id/whale_cup"
+                android:layout_width="48dp"
+                android:layout_height="40dp"
+                android:background="@android:color/transparent">
+                <TextView
+                    android:id="@+id/whale_cup_text"
+                    android:layout_width="48dp"
+                    android:layout_height="30dp"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:background="@drawable/bg_whale_cup"
+                    android:text="+1 杯"
+                    android:textSize="11sp"
+                    android:textColor="#0F2A4A"
+                    android:maxLines="1" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

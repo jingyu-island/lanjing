@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_lottery">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/lot_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="今日运势" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/lot_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点我抽签" android:textSize="28sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/lot_result_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="38dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/lot_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="每日一签，好运连连" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp">
+        <TextView android:id="@+id/lot_roll" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginRight="10dp" android:paddingLeft="16dp" android:paddingRight="16dp" android:gravity="center" android:background="@drawable/btn_circle" android:text="抽签" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    </LinearLayout>
+</FrameLayout>

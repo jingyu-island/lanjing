@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_decision">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:id="@+id/content_pad" android:padding="12dp">
+    <TextView android:id="@+id/dec_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="今天吃什么" android:textSize="12sp" android:textColor="#CCFFFFFF" android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/dec_wheel" android:layout_width="76dp" android:layout_height="76dp"
+        android:layout_marginTop="2dp" android:scaleType="fitCenter"
+        android:contentDescription="决策转盘，点击转动" />
+    <TextView android:id="@+id/dec_result" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:text="点我抽一个" android:textSize="26sp"
+        android:textColor="#FFFFFF" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/dec_result_img" android:adjustViewBounds="true"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:maxHeight="34dp"
+        android:scaleType="fitCenter" android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>

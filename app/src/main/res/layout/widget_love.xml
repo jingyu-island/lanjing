@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_love">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/love_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="恋爱纪念日" android:textSize="14sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/love_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未设置" android:textSize="42sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/love_days_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="52dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/love_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="点我设置纪念日" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+    </LinearLayout>
+</FrameLayout>

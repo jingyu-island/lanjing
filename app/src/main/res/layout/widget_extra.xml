@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_extra">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/extra_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="蓝鲸小岛" android:textSize="13sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/extra_big" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="30sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+            <ImageView android:id="@+id/extra_big_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="64dp" android:scaleType="fitStart" android:visibility="gone" />
+            <TextView android:id="@+id/extra_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView android:id="@+id/extra_img" android:adjustViewBounds="true" android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/mascot" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp">
+        <TextView android:id="@+id/extra_act1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginRight="10dp" android:paddingLeft="16dp" android:paddingRight="16dp" android:gravity="center" android:background="@drawable/btn_circle" android:text="" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/extra_act2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:paddingLeft="16dp" android:paddingRight="16dp" android:gravity="center" android:background="@drawable/btn_circle" android:text="" android:textSize="14sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

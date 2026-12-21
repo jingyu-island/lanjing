@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_weather">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/wea_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="还没设置城市" android:textSize="13sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/wea_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--°" android:textSize="48sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/wea_temp_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="wrap_content"  android:maxHeight="62dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/wea_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点我搜索城市" android:textSize="13sp" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/wea_hours" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选城市后显示" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+
+    </LinearLayout>
+</FrameLayout>

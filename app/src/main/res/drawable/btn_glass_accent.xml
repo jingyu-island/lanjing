@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 音乐播放键液态玻璃圆钮（桌面组件版）：粉橙渐变 + 镜面带 + 亮边 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient android:angle="315" android:startColor="#FFFF8A66"
+                android:centerColor="#FFF0567E" android:endColor="#FFC73E7A" />
+            <stroke android:width="1dp" android:color="#8CFFFFFF" />
+        </shape>
+    </item>
+    <item android:left="7dp" android:right="7dp" android:top="3dp" android:bottom="28dp">
+        <shape android:shape="oval">
+            <gradient android:angle="270" android:startColor="#66FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

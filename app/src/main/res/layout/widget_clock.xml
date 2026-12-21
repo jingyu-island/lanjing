@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_clock">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="18dp">
+    <TextView android:id="@+id/clock_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="蓝鲸小岛 · 时钟" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <TextClock android:id="@+id/clock_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format24Hour="HH:mm" android:format12Hour="h:mm" android:textSize="52sp" android:textStyle="bold" android:textColor="#FFFFFF"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/clock_time_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="62dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/clock_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="日期" android:textSize="15sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/clock_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="今天也要元气满满" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="2" android:ellipsize="end" />
+
+    </LinearLayout>
+</FrameLayout>

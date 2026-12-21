@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_music">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:id="@+id/content_pad" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:id="@+id/mus_art" android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/album_art" android:src="@drawable/photo_4" android:scaleType="centerCrop" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:paddingLeft="12dp">
+    <TextView android:id="@+id/mus_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未连接播放" android:textSize="17sp" android:textColor="#FFFFFF" android:textStyle="bold"  android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/mus_title_img" android:adjustViewBounds="true" android:layout_width="wrap_content" android:layout_height="26dp" android:scaleType="fitStart" android:visibility="gone" />
+    <TextView android:id="@+id/mus_artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点我授权后显示播放" android:textSize="12sp" android:textColor="#CCFFFFFF"  android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout></LinearLayout>
+    <ProgressBar android:id="@+id/mus_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="10dp" android:max="100" android:progress="35" android:progressTint="#FFD93D" android:progressBackgroundTint="#40FFFFFF" />
+    <!-- 播放控制三键等距：每键占三分之一宽作触控区，播放/暂停居中稍大液态玻璃圆钮 -->
+    <LinearLayout android:id="@+id/mus_keys" android:layout_width="match_parent" android:layout_height="62dp" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="4dp">
+        <FrameLayout android:id="@+id/mus_prev" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="上一首">
+            <FrameLayout android:id="@+id/mus_prev_btn" android:layout_width="46dp" android:layout_height="46dp" android:layout_gravity="center" android:background="@drawable/btn_glass_circle">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_music_prev" android:scaleType="fitCenter" />
+            </FrameLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/mus_play" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="播放或暂停">
+            <FrameLayout android:id="@+id/mus_play_btn" android:layout_width="56dp" android:layout_height="56dp" android:layout_gravity="center" android:background="@drawable/btn_glass_accent">
+                <ImageView android:id="@+id/mus_play_icon" android:layout_width="28dp" android:layout_height="28dp" android:layout_gravity="center" android:src="@drawable/ic_music_play" android:scaleType="fitCenter" />
+            </FrameLayout>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/mus_next" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="下一首">
+            <FrameLayout android:id="@+id/mus_next_btn" android:layout_width="46dp" android:layout_height="46dp" android:layout_gravity="center" android:background="@drawable/btn_glass_circle">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_music_next" android:scaleType="fitCenter" />
+            </FrameLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    </LinearLayout>
+</FrameLayout>

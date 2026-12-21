@@ -1,0 +1,18 @@
+蓝鲸小岛素材说明
+
+内置图片：
+- photo_1.webp ~ photo_4.webp（落日海岸/深海蓝/森野/紫霞）：本项目程序生成，随项目 PolyForm Noncommercial 1.0.0（非商业）。
+- 吉祥物与应用图标：本项目手写矢量，品牌资产不授权（fork 须改名换图标）（VectorDrawable 小鲸鱼，含剪影/细节层与自适应图标）；API 26 以下图标 PNG 由同一矢量路径渲染导出。
+- 原 100 张内置壁纸与主题包已移除，不再分发。
+
+字体（均为 SIL Open Font License 1.1，全文见 licenses/OFL.txt）：
+- 霞鹜文楷 Lite（github.com/lxgw/LxgwWenKai-Lite）
+  Copyright 2021-2024 LXGW; Copyright 2020 The Klee Project Authors
+- 思源宋体 Noto Serif SC（Google Fonts，子集）
+  (c) 2017-2024 Adobe
+- 马善政 Ma Shan Zheng（Google Fonts）
+  Copyright 2018 The MaShanZheng Project Authors
+- 站酷快乐体 ZCOOL KuaiLe（Google Fonts）
+  Copyright 2018 The ZCOOL KuaiLe Project Authors
+- 芝芒行书 Zhi Mang Xing（Google Fonts）
+  Copyright 2018 The ZhiMangXing Project Authors

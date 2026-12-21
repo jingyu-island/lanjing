@@ -1,0 +1,15 @@
+# 构建产物不入库
+build/
+# 签名密钥绝不入库（备份在仓库外，见 RELEASE.md）
+*.keystore
+*.jks
+*.idsig
+keystore.properties
+# 本机配置与环境变量文件（可能含 SDK 路径/密码）
+local.properties
+.env
+.env.*
+# 待传更新包不入库（update/ 整目录忽略；已跟踪的 update/version.json 模板仍保留跟踪）
+update/
+# 素材源文件备份（原图/全量字体），不参与构建
+assets-src/
