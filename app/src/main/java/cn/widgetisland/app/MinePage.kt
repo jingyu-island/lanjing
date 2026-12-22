@@ -426,7 +426,7 @@ internal fun MainActivity.buildMine(): View {
                 "不授权不影响其他组件。备份文件由你自己导出保管。")
             .setPositiveButton("知道了", null).show() })
     about.addView(divider())
-    about.addView(plainRow("反馈问题", "复制设备信息并打开 issue 页",
+    about.addView(plainRow("反馈问题", "通过邮件发送，设备信息自动填好",
         tint = Color.parseColor("#E5487C")) {
         val info = "蓝鲸小岛反馈\n" +
             "版本：v${UpdateManager.currentVersionName(this)}" +
@@ -438,17 +438,15 @@ internal fun MainActivity.buildMine(): View {
         val cm = getSystemService(android.content.ClipboardManager::class.java)
         cm?.setPrimaryClip(android.content.ClipData.newPlainText(
             "蓝鲸小岛反馈", info))
-        if (PROJECT_GITHUB_URL.isBlank())
-            liquidToast(this, "设备信息已复制；GitHub 仓库待公开，" +
-                "先把这段发给开发者", Toast.LENGTH_LONG).show()
-        else {
-            liquidToast(this, "设备信息已复制，粘贴到 issue 里即可",
-                Toast.LENGTH_LONG).show()
-            try { startActivity(Intent(Intent.ACTION_VIEW,
-                Uri.parse(PROJECT_GITHUB_URL.trimEnd('/') + "/issues"))) }
-            catch (e: Throwable) {
-                liquidToast(this, "打不开浏览器，信息已复制",
-                    Toast.LENGTH_SHORT).show() } } })
+        try {
+            startActivity(Intent(Intent.ACTION_SENDTO,
+                Uri.parse("mailto:blue-muse-3139@muse.ai")).apply {
+                putExtra(Intent.EXTRA_SUBJECT, "蓝鲸小岛反馈")
+                putExtra(Intent.EXTRA_TEXT, info) })
+        } catch (e: Throwable) {
+            liquidToast(this, "打不开邮件应用，设备信息已复制，" +
+                "请发到 blue-muse-3139@muse.ai",
+                Toast.LENGTH_LONG).show() } })
     val crash = CrashGuard.lastCrash(this)
     if (crash != null) {
         about.addView(divider())
